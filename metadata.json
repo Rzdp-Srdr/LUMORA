@@ -1,0 +1,6 @@
+{
+  "name": "LUMORA",
+  "description": "Professional AI-powered smart camera with real-time composition coaching, atmosphere-based auto enhancement, and studio photo editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

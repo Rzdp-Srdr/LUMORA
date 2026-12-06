@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">LUMORA</string>
+    <string name="developed_by_raj">Developed by Raj</string>
+    <string name="instagram_handle">@onlybout.raj</string>
+    <string name="action_continue">Continue</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_rationale">LUMORA needs camera access to preview the scene, track subjects in real time, and capture high-resolution photographs.</string>
+    <string name="grant_camera_permission">Enable Camera</string>
+    <string name="ai_default_prompt">Find the shot...</string>
+    <string name="settings_title">Camera Settings</string>
+    <string name="editor_title">LUMORA Studio</string>
+    <string name="gallery_title">LUMORA Gallery</string>
+</resources>
